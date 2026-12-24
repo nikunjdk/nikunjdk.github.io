@@ -4,7 +4,7 @@ const all = document.querySelector('.all');
 
 function set(fig, open) {
   fig.setAttribute('aria-expanded', open);
-  document.getElementById(fig.dataset.src).classList.toggle('shut', !open);
+  document.getElementById(fig.dataset.src).classList.toggle('show', open);
 }
 function sync() {
   const every = figs.every(f => f.getAttribute('aria-expanded') === 'true');

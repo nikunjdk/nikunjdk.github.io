@@ -42,8 +42,8 @@ nav a{padding-block:.35rem}
 .open .panel{background:var(--yellow-pale);margin-top:1.5rem;max-width:42rem}
 .js .src{transition:grid-template-rows .22s ease-out}
 .js .src>div{transition:visibility .22s}
-.js .src.shut{grid-template-rows:0fr}
-.js .src.shut>div{visibility:hidden}
+.js .src:not(.show){grid-template-rows:0fr}
+.js .src:not(.show)>div{visibility:hidden}
 
 .nb{white-space:nowrap}
 
@@ -76,6 +76,6 @@ footer{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{
  .open{min-height:0;background:none}.bridge,.hint,nav{display:none}
- .js .src.shut{grid-template-rows:1fr}.js .src.shut>div{visibility:visible}
+ .js .src:not(.show){grid-template-rows:1fr}.js .src:not(.show)>div{visibility:visible}
  .lead{font-size:2rem}h3{font-size:1.4rem}article{padding-top:1.5rem;break-inside:avoid}
 }
